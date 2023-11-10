@@ -10,9 +10,13 @@ Una vez realizada la compra les agradecera y los devolvera al inicio de la tiend
 
 # EJECUCION 🖥️🖱️
 1- Tener instalado Node.js y npm.
+
 2- Descargar el proyecto de GitHub.
+
 3- Entrar al directorio del proyecto.
+
 4- Instalar las dependencias del proyecto.
+
 5- Ejecutar el servidor.
 
 # PASOS A SEGUIR ✅
